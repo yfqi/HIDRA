@@ -1,0 +1,3 @@
+from libero.lifelong.models.base_policy import get_policy_class, get_policy_list
+from libero.lifelong.models.bc_foundation_hidra_base_policy import BCFoundationHidraBasePolicy
+from libero.lifelong.models.bc_foundation_hidra_policy import BCFoundationHidraPolicy

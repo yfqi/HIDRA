@@ -1,0 +1,20 @@
+# training
+n_epochs: 1
+batch_size: 32
+num_workers: 16
+grad_clip: 100.
+loss_scale: 1.0
+intra: 1.0
+inter: 1.0
+
+
+# resume training
+resume: false
+resume_path: ""
+debug: false
+
+use_augmentation: true
+
+defaults:
+    - optimizer@optimizer: adam_w.yaml
+    - scheduler@scheduler: one_cycle.yaml

@@ -1,0 +1,28 @@
+# @package _global_
+
+defaults:
+  - _self_
+  - data: default
+  - policy: bc_foundation_hidra_policy
+  - train: default
+  - eval: default
+  - lifelong: hidra
+  - test: null
+
+seed: 100
+folder: "" # set to the LIBERO dataset directory at launch time
+bddl_folder: ""
+init_states_folder: ""
+load_previous_model: false
+device: "cuda"
+task_embedding_format: "clip"
+text_tokens_or_embeddings: "tokens" # "embeddings" # "tokens" # "hidden_states"
+task_embedding_one_hot_offset: 1
+pretrain: false
+pretrain_model_path: ""
+benchmark_name: "LIBERO_GOAL"
+exp: "debug"
+goal_modality: "BUDS"
+use_ddp: false
+debug_no_eval: false
+num_base: 0
