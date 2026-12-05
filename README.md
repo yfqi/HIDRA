@@ -4,6 +4,10 @@ Official implementation of **HIDRA: Hierarchical Dual-Routing Attention for Repl
 
 [Paper](https://arxiv.org/abs/2610.36374)
 
+<p align="center">
+  <img src="./teaser.png" width="100%">
+</p>
+
 ## Installation
 
 This repository is built upon [DMPEL](https://github.com/HarryLui98/DMPEL) and [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO). Please follow the official DMPEL installation instructions to set up conda environment and LIBREO for datasets.
