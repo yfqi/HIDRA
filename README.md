@@ -2,7 +2,7 @@
 
 Official implementation of **HIDRA: Hierarchical Dual-Routing Attention for Replay-Free Lifelong Imitation Learning** — NeurIPS 2026.
 
-[Paper](https://arxiv.org/abs/2610.36374)
+[![arXiv](https://arxiv.org/abs/2610.36374)
 
 <p align="center">
   <img src="./teaser.png" width="100%">
